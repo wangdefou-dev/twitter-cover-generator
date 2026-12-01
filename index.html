@@ -567,7 +567,9 @@ function fitPreview(){
   const cover = document.getElementById('cover');
   const w = host.clientWidth;
   const h = host.clientHeight || w * 0.4;
-  const scale = Math.min(w/2500, h/1000, 1);
+  // 桌面端四周留白，让预览更集中；手机端仍铺满
+  const k = w > 600 ? 0.86 : 1;
+  const scale = Math.min(w*k/2500, h*k/1000, 1);
   cover.style.transform = `scale(${scale})`;
   inner.style.width = (2500*scale)+'px';
   inner.style.height = (1000*scale)+'px';
