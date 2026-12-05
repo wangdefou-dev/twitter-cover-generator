@@ -1,4 +1,24 @@
 User-agent: *
 Allow: /
 
+# 明确放行国内外 AI 爬虫，方便 AI 搜索和问答引用
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Baiduspider
+User-agent: PetalBot
+User-agent: YisouSpider
+User-agent: Sogou web spider
+User-agent: 360Spider
+Allow: /
+
 Sitemap: https://xcover.defou.ai/sitemap.xml
